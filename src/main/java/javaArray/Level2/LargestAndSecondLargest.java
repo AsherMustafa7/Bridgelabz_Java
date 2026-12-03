@@ -11,21 +11,31 @@ Define variable to store largest and second largest digit and initialize it to z
 Loop through the array and use conditional statements to find the largest and second largest number in the array
 Finally display the largest  and second-largest number
 
+* Author: Asher Mustafa
+* Date: 22-09-2026
 */
 import java.util.*;
 public class LargestAndSecondLargest
 {
     public static void main(String[] args)
     {
+        // Create Scanner object to read user input
         Scanner sc=new Scanner(System.in);
+        // Create an ArrayList to store the input numbers
         ArrayList<Integer> arr=new ArrayList<>();
+        // Loop 10 times to take integer inputs from the user
         for(int i =0 ;i<10;i++)
         {
+            // Prompt user to enter each number
             System.out.print("Enter number "+(i+1)+": ");
+            // Read the integer and add it to the list
             arr.add(sc.nextInt());
         }
+        // Sort the list in ascending order
         Collections.sort(arr);
+        // Print the largest element (last element in the sorted list)
         System.out.println("Largest number: "+arr.get(arr.size()-1));
+        // Print the second largest element (second-to-last element in the sorted list)
         System.out.println("Second largest number: "+arr.get(arr.size()-2));
         // what is collections.sort() method?
         // Collections.sort() is a method in the Collections class that sorts the elements of a list in ascending order.

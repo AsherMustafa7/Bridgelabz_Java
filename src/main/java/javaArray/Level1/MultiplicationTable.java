@@ -14,20 +14,27 @@ import java.util.Scanner;
 
 public class MultiplicationTable {
     public static void main(String[] args) {
+        // Create Scanner object to read user input
         Scanner sc = new Scanner(System.in);
 
+        // Prompt user to enter a number
         System.out.print("Enter a number: ");
+        // Read the integer input
         int number = sc.nextInt();
+        // Create an array to store multiplication results from 1 to 10
         int[] multiplicationTable = new int[10];
 
+        // Calculate and store each product from 1 to 10 in the array
         for (int i = 1; i <= 10; i++) {
             multiplicationTable[i - 1] = number * i;
         }
 
+        // Loop through the array and display the formatted multiplication table
         for (int i = 1; i <= 10; i++) {
             System.out.println(number + " * " + i + " = " + multiplicationTable[i - 1]);
         }
 
+        // Close the Scanner resource
         sc.close();
     }
 }

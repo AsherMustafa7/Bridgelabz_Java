@@ -18,43 +18,63 @@ import java.util.Scanner;
 
 public class OddEvenArrays {
     public static void main(String[] args) {
+        // Create Scanner object to read user input
         Scanner sc = new Scanner(System.in);
 
+        // Prompt user to enter a natural number
         System.out.print("Enter a natural number: ");
+        // Read the integer input
         int number = sc.nextInt();
 
+        // Check if the entered number is a valid natural number (greater than 0)
         if (number <= 0) {
+            // Print error message for invalid input
             System.out.println("Error: Please enter a natural number.");
+            // Close the Scanner before exiting
             sc.close();
+            // Exit the program early
             return;
         }
 
+        // Create array to store odd numbers up to the entered number
         int[] odd = new int[number / 2 + 1];
+        // Create array to store even numbers up to the entered number
         int[] even = new int[number / 2 + 1];
 
+        // Initialize index counters for odd and even arrays
         int oddIndex = 0;
         int evenIndex = 0;
 
+        // Loop from 1 to the entered number to separate odd and even numbers
         for (int i = 1; i <= number; i++) {
+            // Check if the current number is even
             if (i % 2 == 0) {
+                // Store even number and increment even index
                 even[evenIndex] = i;
                 evenIndex++;
+            // Otherwise the current number is odd
             } else {
+                // Store odd number and increment odd index
                 odd[oddIndex] = i;
                 oddIndex++;
             }
         }
 
+        // Print label for odd numbers
         System.out.print("Odd numbers: ");
+        // Loop through stored odd numbers and display them
         for (int i = 0; i < oddIndex; i++) {
             System.out.print(odd[i] + " ");
         }
 
+        // Print label for even numbers on a new line
         System.out.print("\nEven numbers: ");
+        // Loop through stored even numbers and display them
         for (int i = 0; i < evenIndex; i++) {
             System.out.print(even[i] + " ");
         }
 
+        // Close the Scanner resource
         sc.close();
     }
 }

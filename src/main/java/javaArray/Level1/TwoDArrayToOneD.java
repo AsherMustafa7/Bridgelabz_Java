@@ -14,38 +14,55 @@ import java.util.Scanner;
 
 public class TwoDArrayToOneD {
     public static void main(String[] args) {
+        // Create Scanner object to read user input
         Scanner sc = new Scanner(System.in);
 
+        // Prompt user for the number of rows
         System.out.print("Enter number of rows: ");
+        // Read number of rows
         int rows = sc.nextInt();
 
+        // Prompt user for the number of columns
         System.out.print("Enter number of columns: ");
+        // Read number of columns
         int columns = sc.nextInt();
 
+        // Create a 2D array (matrix) with the given dimensions
         int[][] matrix = new int[rows][columns];
 
+        // Use nested loops to read each element of the 2D matrix
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < columns; j++) {
+                // Prompt user for element at row i and column j
                 System.out.print("Enter element [" + i + "][" + j + "]: ");
+                // Store input value in the matrix
                 matrix[i][j] = sc.nextInt();
             }
         }
 
+        // Create a 1D array large enough to hold all matrix elements
         int[] array = new int[rows * columns];
+        // Initialize index tracker for the 1D array
         int index = 0;
 
+        // Copy every element from the 2D matrix into the 1D array
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < columns; j++) {
+                // Assign current matrix element to the 1D array
                 array[index] = matrix[i][j];
+                // Increment 1D array index
                 index++;
             }
         }
 
+        // Display label for the 1D array output
         System.out.print("1D array: ");
+        // Loop through the 1D array and print each element
         for (int i = 0; i < array.length; i++) {
             System.out.print(array[i] + " ");
         }
 
+        // Close the Scanner resource
         sc.close();
     }
 }
