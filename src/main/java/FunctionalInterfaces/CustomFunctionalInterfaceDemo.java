@@ -11,7 +11,7 @@ Hint =>
 4. Invoke abstract, default, and static methods to verify full functionality.
 
 * Author: Asher Mustafa
-* Date: 03-12-2026
+* Date: 20-10-2026
 */
 
 public class CustomFunctionalInterfaceDemo {

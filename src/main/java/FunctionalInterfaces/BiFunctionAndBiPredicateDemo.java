@@ -11,7 +11,7 @@ Hint =>
 4. Define BiFunction instances to calculate discounted prices and format summaries, chaining with andThen().
 
 * Author: Asher Mustafa
-* Date: 03-12-2026
+* Date: 20-10-2026
 */
 
 import java.util.function.BiFunction;

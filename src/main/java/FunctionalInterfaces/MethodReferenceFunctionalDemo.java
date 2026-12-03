@@ -12,7 +12,7 @@ Hint =>
 5. Demonstrate constructor method reference (ClassName::new) with Supplier and BiFunction.
 
 * Author: Asher Mustafa
-* Date: 03-12-2026
+* Date: 20-10-2026
 */
 
 import java.util.Arrays;

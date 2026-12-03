@@ -11,7 +11,7 @@ Hint =>
 4. Apply the composed functions to individual inputs and lists via Streams.
 
 * Author: Asher Mustafa
-* Date: 03-12-2026
+* Date: 20-10-2026
 */
 
 import java.util.Arrays;

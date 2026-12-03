@@ -13,7 +13,7 @@ Hint =>
 5. Print each adjusted date alongside its DayOfWeek to verify accuracy.
 
 * Author: Asher Mustafa
-* Date: 03-12-2026
+* Date: 20-10-2026
 */
 
 import java.time.DayOfWeek;

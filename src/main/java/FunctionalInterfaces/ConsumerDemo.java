@@ -11,7 +11,7 @@ Hint =>
 4. Execute the Consumers with accept() on single elements and forEach() on a list.
 
 * Author: Asher Mustafa
-* Date: 03-12-2026
+* Date: 20-10-2026
 */
 
 import java.util.ArrayList;
