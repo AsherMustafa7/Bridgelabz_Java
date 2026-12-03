@@ -1,417 +1,77 @@
-# Bridgelabz Java
+# BridgeLabz_Java
 
-![Bridgelabz Java](https://drive.google.com/file/d/1-9xq77nPTAaZQFaO5ier8u7R_D-lmMlm/view?usp=sharing)
-
-Java assignments and practice problems completed as part of the BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
+Java assignments, practice problems, and daily learning progress completed as part of the BridgeLabz training program.
 
 ## Repository Structure
 
 - `main`: README and daily task updates
 - `develop`: empty Java project skeleton
-- `feature/*`: week-wise topic branches containing the solutions
-
+- `feature/*`: topic-wise feature branches containing the Java implementations
 
 ## Daily Task Update
 
-### Day 29 - 22 Oct 2026
-**What I have done**
-
-Started learning about Java File IO
-
-**What I will do**
-
-Issues faced
-
-Topics were easier so did not feel like facing any issues
-
-### Day 28 - 21 Oct 2026
-**What I have done**
-
-Questions on Exception Handling (Deeper analysis )
-Regex on more complex Strings (Question Practice)
-Started learning about Java File IO
-
-**What I will do**
-
-Complete Java File IO and Annotations
-Issues faced
-
-Topics were easier so did not feel like facing any issues
-
-### Day 27 - 20 Oct 2026
-**What I have done**
-
-Questions on Exception Handling
-Regex on more complex Strings
-Started learning about Java File IO
-
-**What I will do**
-
-Complete Java File IO and Annotations
-Issues faced
-
-Topics were easier so did not feel like facing any issues
-
-### Day 26 - 19 Oct 2026
-**What I have done**
-
-Questions on Exception Handling
-Regex on more complex Strings
-Started learning about Java File IO
-
-**What I will do**
-
-Complete Java File IO and Annotations
-Issues faced
-
-Topics were easier so did not feel like facing any issues
-
-
-### Day 25 - 17 Oct 2026
-**What I have done**
-
-Exception Handling Questions
-API Stream EXTRA Practice Questions
-
-**What I will do**
-
-JUnit and Regex
-Issues faced
-
-Topics were easier so did not feel like facing any issues
-
-
-### Day 24 - 16 Oct 2026
-**What I have done**
-
-Gave the review 4 on Collections, Java 8 features, Generics
-Started learning about Exception Handling
-
-**What I will do**
-
-Stream API practice on questions
-Issues faced Didn't get enough time to practice on questions (Will catch up soon)
-
-
-
-### Day 23 - 15 Oct 2026
-**What I have done**
-
-Complete java 8 features and enhancements and Streams
-
-**What I will do**
-
-Start new week topics
-Issues faced Didn't get enough time to practice on questions (Will catch up soon)
-
-
-
-### Day 22 - 14 Oct 2026
-**What I have done**
-
-Implemented wildcard in questions
-Completed theoretical concepts of Collections
-
-**What I will do**
-
-Complete the Questions on the Collections Dpp
-Issues faced
-
-Confused between the usage differences between type parameter() and wildcard(<?>)
-
-
-### Day 21 - 13 Oct 2026 
-**What I have done**
-
-Learnt theoretical concepts of generics, wildcards and their use.
-
-**What I will do**
-
-Learn about collections and the implementation of above theoretical concepts in Collections.
-Issues faced
-
-No Issues Faced fortunately
-
-
-### Day 20 - Date: 12 Oct 2026
-**What I have done**
-
-Collections generics, wildcards and some other concepts
-
-**What I will do**
-
-Complete the Questions on the Collections Dpp
-Issues faced
-
-Fortunately none
-
-
-### Day 19 - 10 Oct 2026
-**What I have done**
-
-Revised all the topics of linear data structure.
-Started learning about collection framework
-
-**What I will do**
-
-Complete the task assigned for collection framework
-Issues faced
-
-Fortunately no issues faced
-
-
-### Day 18 - 8 Oct 2026
-**What I have done**
-
-Completed HashMaps
-Completed a few Sorting Problems
-
-**What I will do**
-
-Complete Every Remaining Concept of Data Structure by 12 Oct(Before Review 2)
-Issues faced
-
-Implementation Part is getting Stronger but the theoretical in depth is not as strong as practical
-
-
-### Day 17 - 7 Oct 2026
-**What I have done**
-
-Completed StringBuilder StringBuffer
-Completed BufferedReader, FileReader, InputStreamReader
-
-**What I will do**
-
-Complete Searching, 3 Sorting Problems and Hashmap and Hashing functions
-Issues faced
-
-Struggling to understand the concepts theory part due to less time (Update: Started catching up a few concepts)
-
-
-### Day 16 - 6 Oct 2026
-**What I have done**
-
-Learnt some in depth concepts in Linked List
-Revised all OOPs concepts again
-
-**What I will do**
-
-Complete Linked List Practice Problems
-Start new tasks that will be given
-Issues faced
-
-Didn't get enough time to complete everything I planned
-
-
-### Day 15 - 5 Oct 2026
-**What I have done**
-
-Started learning Data Structures starting
-Implemented LinkedList without using libraries
-
-**What I will do**
-
-Complete Linked List Practice Problems
-Start new tasks that will be given
-Issues faced
-
-Did not understand at first that why do we declare the Node class inside main class as private and static
-
-
-### Day 14 - 3 Oct 2026
-**What I have done**
-
-Revised Every concept of OOPs again
-Did some practice questions on association, aggregation and composition
-
-**What I will do**
-
-Explore the Topics of DSA and start practicing
-Issues faced
-
-Confusion between the restriction difference in Abstract and Interface Classes
-
-
-### Holiday - 2 Oct 2026
-**What I have done**
-
-Completed Every task till day 2 of Object oriented programming
-
-What I will do
-
-Explore some new methods
-Issues faced
-
-Honestly and Fortunately no issue faced
-
-### Day 13 - 1 Oct 2026
-**What I have done**
-
-Completed Inheritance
-Understood all the Concepts of Polymorphism, Abstraction and Encapsulation
-
-**What I will do**
-
-Revise everything again for the Review
-Complete the Questions on the Understood topics.
-Issues faced
-
-couldn't understand the Exact theoretical difference between Association and Aggregation (but finally did)
-
-### Day 12 - 30 sep 2026
-**What I have done**
-
-Completed this staic final and instance of keywords question
-started aggregation and composition
-
-**What I will do**
-
-complete problems on aggregation and composition
-Issues faced
-
-Honestly and Fortunately no issue faced
-
-
-### Day 11 - 29 Sep 2026
-**What I have done**
-
-Completed Constructors, Access Modifiers and
-Internal working of them
-
-**What I will do**
-
-Java Constructors, Access Modifiers, Instances vs Class
-Revise everything for the review
-Issues faced
-
-Confused about the scope of default package protected
-
-
-### Day 10 - 28 Sep 2026
-
-**What I have done**
-
-- Completed level 3 of strings.
-
-**What I will do**
-
-- Will revise the concepts till level 3 of strings.
-
-
-### Day 09 - 27 Sep 2026
-
-**What I have done**
-
-- Revised concepts till java strings level 2
-
-**What I will do**
-
-- Will complete level 3 of Java String.
-
-
-### Day 08 - 26 Sep 2026
-
-**What I have done**
-
-- Completed Level 2 of Java Strings.
-
-**What I will do**
-
-- Will complete level 3 of Java String.
-
-
-### Day 07 - 25 Sep 2026
-
-**What I have done**
-
-- Completed Level 1 of Java Strings.
-
-**What I will do**
-
-- Will complete level 2 and level 3 of Java String.
-
-### Day 06 - 24 Sep 2026
-
-**What I have done**
-
-- Completed all Java Methords till level 3  pushed to GitHub
-
-**What I will do**
-
-- Will move on to Assignment problems from Java Strings
-
-### Day 05 - 23 Sep 2026
-
-**What I have done**
-
-- Completed all Java Arrays and and level 1 and 2 of java Methords and pushed to GitHub
-
-**What I will do**
-
-- Will move on to Assignment problems from Java Methords
-
-### Day 04 - 22 Sep 2026
-
-**What I have done**
-
-- Worked on Java Arrays
-- Completed one question in level 1 and 4 in level 2
-
-**What I will do**
-
-- Complete the remaining Assignment problems
-
-### Day 03 - 21 Sep 2026
-
-**What I have done**
-
-- Worked on Java programming elements remaining questions
-- Solved 28 Questions from Java Control Flow Assignment
-- (A few problems are still left from level 2 and full level 3 in Java Control Flow, which will be completed by the mid of this week)
-
-**What I will do**
-
-- Complete the remaining Assignment problems and hopefully from new assignments
-
-**Issues faced**
-
-- Comparatively slow in finding real use cases for switch function (as it is a new concept for me)
-
----
-
-### Day 02 - 19 Sep 2026
-
-**What I have done**
-
-- Understood the concepts of loops in more detail
-- Implemented some of the types in IntelliJ IDEA
-- Completed 15 questions of different level Java Programming Elements Assignment
-
-**What I will do**
-
-- Complete the remaining Assignment problems
-- Explore some useful libraries and functions that can help further in coding
-
-**Issues faced**
-
-- Got really confused between understanding how I can apply Math.random for different ranges
-- Understood the issue and also learnt the Random library
-
----
-
-### Day 01 - 18 Sep 2026
-
-**What I have done**
-
-- Set up the repository with main, develop and feature branches
-- Solved 5 problems on variables and data types (`feature/coreProgramming` > `javaProgrammingElement`)
-
-**What I will do**
-
-- Complete the remaining operator problems
-- Start the `javaControlFlow` package (if-else and switch)
-
-**Issues faced**
-
-- Confused between different types of branch commands
-'@ | Set-Content README.md
+| Date | What I Have Done | Issue Faced |
+| :---: | :--- | :--- |
+| 18-09-2026 | Set up the repository with `main`, `develop`, and `feature/*` branches. Solved 5 problems on variables and data types (`feature/coreProgramming` > `javaProgrammingElement`). | Confused between different types of Git branch commands. |
+| 19-09-2026 | Understood loop concepts in more detail, implemented examples in IntelliJ IDEA, and completed 15 questions of different levels from the Java Programming Elements assignment. | Got confused understanding how to apply `Math.random` for different ranges; resolved it after learning the `Random` library. |
+| 21-09-2026 | Worked on the remaining Java Programming Elements questions and solved 28 questions from the Java Control Flow assignment (with a few Level 2 and Level 3 problems left for later in the week). | Comparatively slow in finding real use cases for the `switch` statement as it was a new concept. |
+| 22-09-2026 | Worked on Java Arrays; completed 1 question in Level 1 and 4 questions in Level 2. | None |
+| 23-09-2026 | Completed all Java Arrays problems and Level 1 & Level 2 of Java Methods, and pushed them to GitHub. | None |
+| 24-09-2026 | Completed all Java Methods problems up to Level 3 and pushed them to GitHub. | None |
+| 25-09-2026 | Completed Level 1 of Java Strings. | None |
+| 26-09-2026 | Completed Level 2 of Java Strings. | None |
+| 27-09-2026 | Revised concepts up to Java Strings Level 2. | None |
+| 28-09-2026 | Completed Level 3 of Java Strings. | None |
+| 29-09-2026 | Completed Constructors, Access Modifiers, and their internal working. | Confused about the scope of `default` (package-private) and `protected` access modifiers. |
+| 30-09-2026 | Completed `this`, `static`, `final`, and `instanceof` keyword questions; started Aggregation and Composition. | None |
+| 01-10-2026 | Completed Inheritance and understood the concepts of Polymorphism, Abstraction, and Encapsulation. | Initially could not understand the exact theoretical difference between Association and Aggregation, but resolved it. |
+| 02-10-2026 | Completed every task up to Day 2 of Object-Oriented Programming. | None |
+| 03-10-2026 | Revised every concept of OOPs again and solved practice questions on Association, Aggregation, and Composition. | Confusion between the restriction differences in Abstract classes and Interfaces. |
+| 05-10-2026 | Started learning Data Structures and implemented a LinkedList without using built-in libraries. | Did not understand at first why the `Node` class is declared inside the main class as `private` and `static`. |
+| 06-10-2026 | Learned in-depth concepts in Linked Lists and revised all OOPs concepts again. | Did not get enough time to complete everything planned. |
+| 07-10-2026 | Completed `StringBuilder`, `StringBuffer`, `BufferedReader`, `FileReader`, and `InputStreamReader`. | Struggled to understand the theoretical concepts due to limited time (started catching up). |
+| 08-10-2026 | Completed HashMaps and solved a few Sorting problems. | Practical implementation became stronger, though theoretical depth needed more work. |
+| 10-10-2026 | Revised all topics of linear data structures and started learning the Collections Framework. | None |
+| 12-10-2026 | Worked on Collections, Generics, Wildcards, and related concepts. | None |
+| 13-10-2026 | Learned theoretical concepts of Generics, Wildcards, and their usage. | None |
+| 14-10-2026 | Implemented wildcards in practice questions and completed theoretical concepts of Collections. | Confused between the usage differences of type parameters (`<T>`) and wildcards (`<?>`). |
+| 15-10-2026 | Completed Java 8 features, enhancements, and Stream API. | Did not get enough time to practice all questions. |
+| 16-10-2026 | Completed Review 4 on Collections, Java 8 features, and Generics; started learning Exception Handling. | Did not get enough time to practice all questions. |
+| 17-10-2026 | Practiced Exception Handling questions and extra Stream API practice problems. | None |
+| 19-10-2026 | Worked on Exception Handling questions, Regex on complex strings, and began exploring Java File I/O alongside Generics, Streams, and Optional classes. | None |
+| 20-10-2026 | Practiced Exception Handling questions, Regex on complex strings, Java 8 Lambda/Stream assignments, and continued Java File I/O. | None |
+| 21-10-2026 | Completed deeper analysis on Exception Handling assignments, practiced complex Regex patterns and groups, and continued Java File I/O. | None |
+| 22-10-2026 | Started practicing Java File I/O (`FileInputStream`, `FileReader`, `BufferedReader`, and `ByteStream` examples). | None |
+| 24-10-2026 | Built additional Java I/O Stream programs covering `ByteStream` file and PDF copying, custom buffered copying, `CharacterStreams` (`FileReader`/`FileWriter`), `InputStreamReader` conversion, and Unicode file handling. | None |
+| 25-10-2026 | Organized Java I/O Stream packages and started Java Multithreading: created threads by extending `Thread` and implementing `Runnable`, and practiced `run()` vs `start()`. | Faced initial difficulties understanding the difference between calling `run()` directly and starting a thread with `start()`. |
+| 26-10-2026 | Set up SQL, learned basic SQL query commands, and revised for the review. | None |
+| 27-10-2026 | Implemented 8 core Java Design Patterns (`Singleton`, `Factory Method`, `Abstract Factory`, `Builder`, `Adapter`, `Decorator`, `Facade`, `Observer`), practiced advanced Multithreading (`sleep`, `join`, `Callable`, `ExecutorService`, `Future`, `Atomic` classes, daemon threads, synchronization, static synchronization, `volatile`, and thread lifecycle), and completed Java I/O assignments (`AddressBook` and `EmployeePayrollService`). | Faced difficulties understanding thread synchronization, concurrent execution, and choosing suitable design patterns for real-world scenarios. |
+| 28-10-2026 | Learned SQL commands and database operations, worked on GCR database problem statements, and started working on JDBC and SQL. | Had difficulty writing SQL queries involving multiple conditions and database operations. |
+| 29-10-2026 | Continued working on JDBC and SQL. | None |
+| 30-10-2026 | Learned additional concepts based on JDBC and SQL. | None |
+| 31-10-2026 | Started learning Spring Framework. | Found it challenging to understand the Spring architecture and its core components. |
+| 02-11-2026 | Worked on Dependency Injection (DI), Inversion of Control (IoC), and CRUD applications. | None |
+| 03-11-2026 | Practiced advanced Multithreading (`CyclicBarrier` and `Livelock`), built Maven & Tomcat Java Servlet exercises (HTTP servlets, login/registration forms, `ServletConfig`, `ServletContext`, JSON serialization, and error handling), and revised Spring Boot and JDBC. | Needed more practice integrating JDBC with Spring Boot and configuring Maven/Tomcat servlets. |
+| 04-11-2026 | Revised Spring Boot and JDBC. | Faced difficulties revising annotations and understanding their practical applications. |
+| 05-11-2026 | Revised Spring Boot and JDBC. | None |
+| 06-11-2026 | Revised Spring, Spring Boot, DBMS, and JDBC. | None |
+| 11-11-2026 | Learned Spring DTO, Exception Handling, Logging, and Filter Chain. | Found it challenging to understand request processing through filters and exception handling flow. |
+| 12-11-2026 | Learned Spring AOP and Spring JPA. | None |
+| 13-11-2026 | Completed the Advanced Spring Boot review and worked on projects. | Faced some challenges implementing multiple Spring Boot concepts together in projects. |
+| 14-11-2026 | Worked on the Hospital Management project and other Spring Boot projects. | Faced difficulties integrating different modules and managing project dependencies. |
+| 16-11-2026 | Worked on projects and started learning Frontend Development. | None |
+| 17-11-2026 | Learned concepts based on HTML and CSS. | None |
+| 18-11-2026 | Continued learning and practicing HTML and CSS concepts. | None |
+| 19-11-2026 | Practiced HTML and CSS concepts and layouts. | None |
+| 20-11-2026 | Learned HTML, CSS, and JavaScript. | None |
+| 21-11-2026 | Continued learning HTML, CSS, and JavaScript. | Had some confusion regarding JavaScript functions, events, and asynchronous concepts. |
+| 23-11-2026 | Started learning React concepts, including Props, Hooks, State, Virtual DOM, and Components. | None |
+| 24-11-2026 | Practiced React concepts including Props, Hooks, Virtual DOM, State, and Components. | None |
+| 25-11-2026 | Learned Conditional Rendering, Bootstrap, and Higher-Order Components (HOCs) in React. | Faced difficulty understanding the use of Bootstrap in React. |
+| 26-11-2026 | Learned React Table, React Grid, and jQuery Grid concepts. | None |
+| 27-11-2026 | Revised React and worked on the Fundoo Frontend project. | Faced difficulties integrating components and managing state across the application. |
+| 28-11-2026 | Completed the Fundoo Frontend project and started learning Python. | Faced initial difficulties adjusting to Python syntax and understanding its differences from JavaScript and Java. |
+| 30-11-2026 | Learned and practiced Python concepts related to Lists, Tuples, and Dictionaries. | Faced difficulties while solving hard-level questions. |
+| 01-12-2026 | Learned and practiced problems on Python Lists, Tuples, and Dictionaries; completed questions based on Topics 2 and 3. | None |
+| 02-12-2026 | Learned and practiced problems on Python Functions and Methods; completed questions based on Topics 4 and 5. | None |
+| 03-12-2026 | Added missing multiline header and single-line comments across all feature branches, added 10 `JavaBuiltInFunctions` programs, implemented the remaining 15 GoF Design Patterns (completing all 23), and added 10 `FunctionalInterfaces` and 10 `DateAndTime` programs. | None |
