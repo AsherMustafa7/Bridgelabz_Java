@@ -1,7 +1,22 @@
 package JavaConstructor.level1;
 
+/*
+Write a simple Java program to print "Hello, World!" to the console.
+
+Hint =>
+1. Create a public class named hello.
+2. Define the main method as the entry point of the program.
+3. Print "Hello, World!" using System.out.println.
+
+* Author: Asher Mustafa
+* Date: 30-09-2026
+*/
+
+// Simple starter class to print a greeting message
 public class hello {
+    // Entry point of the program
     public static void main(String[] args) {
+        // Print "Hello, World!" to standard output
         System.out.println("Hello, World!");
     }
 }
