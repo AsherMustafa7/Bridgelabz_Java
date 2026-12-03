@@ -17,7 +17,7 @@ Java assignments, practice problems, and daily learning progress completed as pa
 | 21-09-2026 | Worked on the remaining Java Programming Elements questions and solved 28 questions from the Java Control Flow assignment (with a few Level 2 and Level 3 problems left for later in the week). | Comparatively slow in finding real use cases for the `switch` statement as it was a new concept. |
 | 22-09-2026 | Worked on Java Arrays; completed 1 question in Level 1 and 4 questions in Level 2. | None |
 | 23-09-2026 | Completed all Java Arrays problems and Level 1 & Level 2 of Java Methods, and pushed them to GitHub. | None |
-| 24-09-2026 | Completed all Java Methods problems up to Level 3 and pushed them to GitHub. | None |
+| 24-09-2026 | Completed all Java Methods problems up to Level 3, implemented 10 `JavaBuiltInFunctions` programs (`Math`, `String`, `StringBuilder`, `Arrays`, `Character`, wrapper classes, `Random`, `BigInteger`), and pushed them to GitHub. | None |
 | 25-09-2026 | Completed Level 1 of Java Strings. | None |
 | 26-09-2026 | Completed Level 2 of Java Strings. | None |
 | 27-09-2026 | Revised concepts up to Java Strings Level 2. | None |
@@ -38,14 +38,14 @@ Java assignments, practice problems, and daily learning progress completed as pa
 | 15-10-2026 | Completed Java 8 features, enhancements, and Stream API. | Did not get enough time to practice all questions. |
 | 16-10-2026 | Completed Review 4 on Collections, Java 8 features, and Generics; started learning Exception Handling. | Did not get enough time to practice all questions. |
 | 17-10-2026 | Practiced Exception Handling questions and extra Stream API practice problems. | None |
-| 19-10-2026 | Worked on Exception Handling questions, Regex on complex strings, and began exploring Java File I/O alongside Generics, Streams, and Optional classes. | None |
-| 20-10-2026 | Practiced Exception Handling questions, Regex on complex strings, Java 8 Lambda/Stream assignments, and continued Java File I/O. | None |
+| 19-10-2026 | Worked on Exception Handling questions, Regex on complex strings, Generics, Streams, and completed `OptionalClasses` along with 10 scenario-based Java 8 Optional Class coding challenges (Banking, Healthcare, E-Commerce, Education, HR, Travel, Automotive, Supply Chain, and FinTech). | None |
+| 20-10-2026 | Practiced Exception Handling questions, Regex on complex strings, Java 8 Lambda/Stream assignments, `FunctionalInterfaces` (10 foundational programs and 10 scenario-based coding challenges), and Java 8 `DateAndTime` API (10 foundational programs and 10 scenario-based coding challenges). | None |
 | 21-10-2026 | Completed deeper analysis on Exception Handling assignments, practiced complex Regex patterns and groups, and continued Java File I/O. | None |
 | 22-10-2026 | Started practicing Java File I/O (`FileInputStream`, `FileReader`, `BufferedReader`, and `ByteStream` examples). | None |
 | 24-10-2026 | Built additional Java I/O Stream programs covering `ByteStream` file and PDF copying, custom buffered copying, `CharacterStreams` (`FileReader`/`FileWriter`), `InputStreamReader` conversion, and Unicode file handling. | None |
 | 25-10-2026 | Organized Java I/O Stream packages and started Java Multithreading: created threads by extending `Thread` and implementing `Runnable`, and practiced `run()` vs `start()`. | Faced initial difficulties understanding the difference between calling `run()` directly and starting a thread with `start()`. |
 | 26-10-2026 | Set up SQL, learned basic SQL query commands, and revised for the review. | None |
-| 27-10-2026 | Implemented 8 core Java Design Patterns (`Singleton`, `Factory Method`, `Abstract Factory`, `Builder`, `Adapter`, `Decorator`, `Facade`, `Observer`), practiced advanced Multithreading (`sleep`, `join`, `Callable`, `ExecutorService`, `Future`, `Atomic` classes, daemon threads, synchronization, static synchronization, `volatile`, and thread lifecycle), and completed Java I/O assignments (`AddressBook` and `EmployeePayrollService`). | Faced difficulties understanding thread synchronization, concurrent execution, and choosing suitable design patterns for real-world scenarios. |
+| 27-10-2026 | Implemented all 23 GoF Java Design Patterns (Creational, Structural, and Behavioral), practiced advanced Multithreading (`sleep`, `join`, `Callable`, `ExecutorService`, `Future`, `Atomic` classes, daemon threads, synchronization, static synchronization, `volatile`, and thread lifecycle), and completed Java I/O assignments (`AddressBook` and `EmployeePayrollService`). | Faced difficulties understanding thread synchronization, concurrent execution, and choosing suitable design patterns for real-world scenarios. |
 | 28-10-2026 | Learned SQL commands and database operations, worked on GCR database problem statements, and started working on JDBC and SQL. | Had difficulty writing SQL queries involving multiple conditions and database operations. |
 | 29-10-2026 | Continued working on JDBC and SQL. | None |
 | 30-10-2026 | Learned additional concepts based on JDBC and SQL. | None |
@@ -74,4 +74,3 @@ Java assignments, practice problems, and daily learning progress completed as pa
 | 30-11-2026 | Learned and practiced Python concepts related to Lists, Tuples, and Dictionaries. | Faced difficulties while solving hard-level questions. |
 | 01-12-2026 | Learned and practiced problems on Python Lists, Tuples, and Dictionaries; completed questions based on Topics 2 and 3. | None |
 | 02-12-2026 | Learned and practiced problems on Python Functions and Methods; completed questions based on Topics 4 and 5. | None |
-| 03-12-2026 | Added missing multiline header and single-line comments across all feature branches, added 10 `JavaBuiltInFunctions` programs, implemented the remaining 15 GoF Design Patterns (completing all 23), and added 10 `FunctionalInterfaces` and 10 `DateAndTime` programs. | None |
