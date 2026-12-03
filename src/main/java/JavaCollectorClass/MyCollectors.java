@@ -1,13 +1,25 @@
+/*
+ * Problem Statement: Implement a custom utility class replicating standard Java 8
+ * Collectors methods (toList, toSet, toCollection, joining, counting, minBy, maxBy,
+ * summing, averaging, reducing, groupingBy, partitioningBy, and collectingAndThen).
+ * Hint => Use Collector.of() with supplier, accumulator, combiner, and optional
+ * finisher functions to build each custom Collector implementation.
+ *
+ * Author: Asher Mustafa
+ * Date: 20-10-2026
+ */
 package JavaCollectorClass;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
 
+// Utility class providing custom implementations of Stream Collector factories
 public class MyCollectors
 {
     // Collect elements into a List
     public static <T> Collector<T, ?, List<T>> toList()
     {
+        // Supply ArrayList, accumulate via add, and combine with addAll
         return Collector.of(
             () -> new ArrayList<T>(),
 
@@ -25,6 +37,7 @@ public class MyCollectors
     // Collect elements into a Set
     public static <T> Collector<T, ?, Set<T>> toSet()
     {
+        // Supply HashSet, accumulate via add, and combine with addAll
         return Collector.of(
             () -> new HashSet<T>(),
 
@@ -43,6 +56,7 @@ public class MyCollectors
     public static <T, C extends Collection<T>>
     Collector<T, ?, C> toCollection(Supplier<C> supplier)
     {
+        // Use caller-provided supplier to accumulate and merge elements
         return Collector.of(
             supplier,
 
@@ -60,6 +74,7 @@ public class MyCollectors
     // Join strings without a delimiter
     public static Collector<CharSequence, ?, String> joining()
     {
+        // Accumulate character sequences into a StringBuilder and finish as String
         return Collector.of(
             () -> new StringBuilder(),
 
@@ -80,6 +95,7 @@ public class MyCollectors
     public static Collector<CharSequence, ?, String>
     joining(CharSequence delimiter)
     {
+        // Accumulate strings into a StringJoiner configured with delimiter
         return Collector.of(
             () -> new StringJoiner(delimiter),
 
@@ -102,6 +118,7 @@ public class MyCollectors
             CharSequence prefix,
             CharSequence suffix)
     {
+        // Accumulate strings into a StringJoiner with delimiter, prefix, and suffix
         return Collector.of(
             () -> new StringJoiner(delimiter, prefix, suffix),
 
@@ -121,6 +138,7 @@ public class MyCollectors
     // Count the elements
     public static <T> Collector<T, ?, Long> counting()
     {
+        // Use a single-element long array as a mutable counter container
         return Collector.of(
             () -> new long[1],
 
@@ -141,6 +159,7 @@ public class MyCollectors
     public static <T> Collector<T, ?, Optional<T>>
     minBy(Comparator<? super T> comparator)
     {
+        // Track the smallest element seen so far and wrap in Optional
         return Collector.of(
             () -> new Object[1],
 
@@ -184,6 +203,7 @@ public class MyCollectors
     public static <T> Collector<T, ?, Optional<T>>
     maxBy(Comparator<? super T> comparator)
     {
+        // Track the largest element seen so far and wrap in Optional
         return Collector.of(
             () -> new Object[1],
 
@@ -227,6 +247,7 @@ public class MyCollectors
     public static <T> Collector<T, ?, Integer>
     summingInt(ToIntFunction<? super T> mapper)
     {
+        // Accumulate mapped int values into a single-element int array
         return Collector.of(
             () -> new int[1],
 
@@ -247,6 +268,7 @@ public class MyCollectors
     public static <T> Collector<T, ?, Long>
     summingLong(ToLongFunction<? super T> mapper)
     {
+        // Accumulate mapped long values into a single-element long array
         return Collector.of(
             () -> new long[1],
 
@@ -267,6 +289,7 @@ public class MyCollectors
     public static <T> Collector<T, ?, Double>
     summingDouble(ToDoubleFunction<? super T> mapper)
     {
+        // Accumulate mapped double values into a single-element double array
         return Collector.of(
             () -> new double[1],
 
@@ -287,6 +310,7 @@ public class MyCollectors
     public static <T> Collector<T, ?, Double>
     averagingInt(ToIntFunction<? super T> mapper)
     {
+        // Store running sum at index 0 and element count at index 1
         return Collector.of(
             () -> new long[2],
 
@@ -311,6 +335,7 @@ public class MyCollectors
     public static <T> Collector<T, ?, Double>
     averagingDouble(ToDoubleFunction<? super T> mapper)
     {
+        // Store running double sum at index 0 and count at index 1
         return Collector.of(
             () -> new double[2],
 
@@ -335,6 +360,7 @@ public class MyCollectors
     public static <T> Collector<T, ?, T>
     reducing(T identity, BinaryOperator<T> operator)
     {
+        // Seed container with identity and fold each element via binary operator
         return Collector.of(
             () -> new Object[] { identity },
 
@@ -357,10 +383,12 @@ public class MyCollectors
     Collector<T, ?, Map<K, List<T>>> groupingBy(
         Function<? super T, ? extends K> classifier)
     {
+        // Map each classification key to a List of matching elements
         return Collector.of(
             () -> new HashMap<K, List<T>>(),
 
             (map, element) -> {
+                // Compute group key and append element to its bucket
                 K key = classifier.apply(element);
 
                 map.computeIfAbsent(
@@ -369,6 +397,7 @@ public class MyCollectors
             },
 
             (map1, map2) -> {
+                // Merge buckets from map2 into map1
                 map2.forEach((key, list) -> {
                     map1.computeIfAbsent(
                         key, k -> new ArrayList<T>()
@@ -386,10 +415,12 @@ public class MyCollectors
         Function<? super T, ? extends K> classifier,
         Collector<T, A, D> downstream)
     {
+        // Group into downstream accumulator containers and apply finisher per key
         return Collector.of(
             () -> new HashMap<K, A>(),
 
             (map, element) -> {
+                // Classify element and feed it into the group's downstream accumulator
                 K key = classifier.apply(element);
 
                 A container = map.computeIfAbsent(
@@ -402,6 +433,7 @@ public class MyCollectors
             },
 
             (map1, map2) -> {
+                // Merge downstream containers for matching keys
                 map2.forEach((key, container2) -> {
                     A container1 = map1.get(key);
 
@@ -424,6 +456,7 @@ public class MyCollectors
             },
 
             map -> {
+                // Convert each accumulated container into its finished downstream result
                 Map<K, D> result = new HashMap<>();
 
                 map.forEach((key, container) -> {
@@ -443,6 +476,7 @@ public class MyCollectors
     Collector<T, ?, Map<Boolean, List<T>>> partitioningBy(
         Predicate<? super T> predicate)
     {
+        // Pre-populate true and false keys and route elements via predicate
         return Collector.of(
             () -> {
                 Map<Boolean, List<T>> map = new HashMap<>();
@@ -470,6 +504,7 @@ public class MyCollectors
         Collector<T, A, R> collector,
         Function<R, RR> finisher)
     {
+        // Delegate collection steps and apply an extra finisher transformation
         return Collector.of(
             () -> collector.supplier().get(),
 
@@ -494,44 +529,55 @@ public class MyCollectors
     // Example usage
     public static void main(String[] args)
     {
+        // Initialize sample list of integers
         List<Integer> numbers = Arrays.asList(
             10, 20, 30, 40, 50
         );
 
+        // Collect stream into a List using custom toList()
         List<Integer> list = numbers.stream()
             .collect(MyCollectors.toList());
 
+        // Collect stream into a Set using custom toSet()
         Set<Integer> set = numbers.stream()
             .collect(MyCollectors.toSet());
 
+        // Count total elements using custom counting()
         Long count = numbers.stream()
             .collect(MyCollectors.counting());
 
+        // Sum integers using custom summingInt()
         Integer sum = numbers.stream()
             .collect(MyCollectors.summingInt(n -> n));
 
+        // Compute average using custom averagingInt()
         Double average = numbers.stream()
             .collect(MyCollectors.averagingInt(n -> n));
 
+        // Find maximum integer using custom maxBy()
         Optional<Integer> max = numbers.stream()
             .collect(MyCollectors.maxBy(
                 (a, b) -> Integer.compare(a, b)
             ));
 
+        // Group integers by parity using custom groupingBy()
         Map<Integer, List<Integer>> grouped = numbers.stream()
             .collect(MyCollectors.groupingBy(
                 n -> n % 2
             ));
 
+        // Partition integers >= 30 using custom partitioningBy()
         Map<Boolean, List<Integer>> partitioned = numbers.stream()
             .collect(MyCollectors.partitioningBy(
                 n -> n >= 30
             ));
 
+        // Join string representations with comma delimiter using custom joining()
         String joined = numbers.stream()
             .map(n -> n.toString())
             .collect(MyCollectors.joining(", "));
 
+        // Print all custom collector results
         System.out.println("List: " + list);
         System.out.println("Set: " + set);
         System.out.println("Count: " + count);

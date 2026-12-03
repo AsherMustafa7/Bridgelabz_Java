@@ -1,14 +1,27 @@
+/*
+ * Problem Statement: Implement a Hotel Reservation System using Java 8 Streams to filter,
+ * sort, count, find the cheapest hotel, compute average prices, and group hotels by city.
+ * Hint => Define a Hotel class with name, city, pricePerNight, and rating, then apply
+ * Stream operations like filter(), sorted(), min(), mapToDouble().average(), and
+ * Collectors.groupingBy().
+ *
+ * Author: Asher Mustafa
+ * Date: 20-10-2026
+ */
 package Java8Assignments.HotelReservationSystem;
 
 import java.util.*;
 import java.util.stream.*;
 
+// Model class representing a hotel
 class Hotel {
+    // Store hotel name, city, nightly rate, and rating
     String name;
     String city;
     double pricePerNight;
     double rating;
 
+    // Constructor to initialize hotel details
     Hotel(String name, String city,
           double pricePerNight, double rating) {
         this.name = name;
@@ -17,18 +30,22 @@ class Hotel {
         this.rating = rating;
     }
 
+    // Return the city where the hotel is located
     public String getCity() {
         return city;
     }
 
+    // Return the hotel's nightly rate
     public double getPricePerNight() {
         return pricePerNight;
     }
 
+    // Return the hotel's rating
     public double getRating() {
         return rating;
     }
 
+    // Format hotel information as a readable string
     public String toString() {
         return name + " | " + city
                 + " | Rs." + pricePerNight
@@ -36,9 +53,12 @@ class Hotel {
     }
 }
 
+// Main class demonstrating Stream API queries on hotels
 public class HotelReservationSystem {
+    // Entry point of the Hotel Reservation System
     public static void main(String[] args) {
 
+        // Initialize a list of sample hotels
         List<Hotel> hotels = Arrays.asList(
                 new Hotel("Taj Hotel", "Chennai", 8000, 4.8),
                 new Hotel("Grand Palace", "Mumbai", 6000, 4.5),
@@ -82,6 +102,7 @@ public class HotelReservationSystem {
                 .filter(h -> h.getCity().equalsIgnoreCase("Mumbai"))
                 .count();
 
+        // Display total number of hotels in Mumbai
         System.out.println("\nHotels in Mumbai: " + mumbaiCount);
 
         // 7. Find hotels with rating >= 4.5
@@ -95,6 +116,7 @@ public class HotelReservationSystem {
                 .min(Comparator.comparingDouble(
                         Hotel::getPricePerNight));
 
+        // Display the cheapest hotel if present
         System.out.println("\nCheapest Hotel:");
         cheapest.ifPresent(System.out::println);
 
@@ -104,6 +126,7 @@ public class HotelReservationSystem {
                 .average()
                 .orElse(0.0);
 
+        // Display the calculated average nightly price
         System.out.println("\nAverage Price: Rs." + averagePrice);
 
         // 10. Count hotels in each city
@@ -113,6 +136,7 @@ public class HotelReservationSystem {
                                 Hotel::getCity,
                                 Collectors.counting()));
 
+        // Display hotel count per city
         System.out.println("\nHotels Count by City:");
         hotelsByCity.forEach((city, count) ->
                 System.out.println(city + " -> " + count));

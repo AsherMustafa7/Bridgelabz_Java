@@ -1,16 +1,29 @@
+/*
+ * Problem Statement: Implement an Address Book System using Java 8 Streams to store,
+ * search, sort, filter, count, and group contacts by city and state.
+ * Hint => Model a Contact class with name, city, state, and phone fields, then use
+ * Stream API operations such as filter(), sorted(), map(), distinct(), count(), and
+ * Collectors.groupingBy() to query the contact list.
+ *
+ * Author: Asher Mustafa
+ * Date: 20-10-2026
+ */
 package Java8Assignments.AddressBookSystem;
 
 
 import java.util.*;
 import java.util.stream.*;
 
+// Model class representing an address book contact
 class Contact {
+    // Store contact personal and location details
     String firstName;
     String lastName;
     String city;
     String state;
     String phone;
 
+    // Constructor to initialize contact attributes
     Contact(String firstName, String lastName,
             String city, String state, String phone) {
         this.firstName = firstName;
@@ -20,18 +33,22 @@ class Contact {
         this.phone = phone;
     }
 
+    // Return contact's first name
     public String getFirstName() {
         return firstName;
     }
 
+    // Return contact's city
     public String getCity() {
         return city;
     }
 
+    // Return contact's state
     public String getState() {
         return state;
     }
 
+    // Format contact details as a readable string
     public String toString() {
         return firstName + " " + lastName
                 + " | " + city + " | " + state
@@ -39,11 +56,15 @@ class Contact {
     }
 }
 
+// Main class demonstrating Stream API operations on contacts
 public class AddressBookSystem {
+    // Entry point of the Address Book System application
     public static void main(String[] args) {
 
+        // Create list to hold Contact objects
         List<Contact> contacts = new ArrayList<>();
 
+        // Add sample contacts to the address book
         contacts.add(new Contact(
                 "Asher", "Mustafa", "Chennai",
                 "Tamil Nadu", "9876543210"));
@@ -97,6 +118,7 @@ public class AddressBookSystem {
                 .filter(c -> c.getCity().equalsIgnoreCase("Chennai"))
                 .count();
 
+        // Display count of contacts in Chennai
         System.out.println("\nContacts in Chennai: " + chennaiCount);
 
         // 7. Find a contact by first name
@@ -119,6 +141,7 @@ public class AddressBookSystem {
                 contacts.stream()
                         .collect(Collectors.groupingBy(Contact::getCity));
 
+        // Print each city and its associated contacts
         groupedContacts.forEach((city, list) ->
                 System.out.println(city + " -> " + list));
 
@@ -130,6 +153,7 @@ public class AddressBookSystem {
                                 Contact::getCity,
                                 Collectors.counting()));
 
+        // Print each city with its total contact count
         countByCity.forEach((city, count) ->
                 System.out.println(city + " -> " + count));
     }

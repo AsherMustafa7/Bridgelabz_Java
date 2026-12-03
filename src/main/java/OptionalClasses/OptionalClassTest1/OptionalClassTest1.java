@@ -1,59 +1,42 @@
-/*
-Line-by-line explanation
-1. import java.util.*;
-   - Imports utility classes, including Optional.
-2. public class Main {
-   - Defines the Main class.
-3. static String getDefaultName() {
-   - Defines a method that returns a String.
-4. System.out.println("Creating default");
-   - Prints Creating default when the method is called.
-5. return "Unknown";
-   - Returns the default name Unknown.
-6. Optional<String> name = Optional.of("Asher");
-   - Creates an Optional containing Asher. It is not empty.
-7. String a = name.orElse(getDefaultName());
-   - Returns Asher because the Optional contains a value.
-   - Important: getDefaultName() is still executed because orElse() evaluates its argument eagerly.
-8. System.out.println(a);
-   - Prints Asher.
-9. Optional<String> name2 = Optional.empty();
-   - Creates an empty Optional, containing no value.
-10. String b = name2.orElseGet(() -> getDefaultName());
-    - Since name2 is empty, orElseGet() calls getDefaultName() to obtain the default value Unknown.
-    - The lambda () -> getDefaultName() delays the method call until needed.
-11. System.out.println(b);
-    - Prints Unknown.
-12. }
-    - Closes the main() method and the class.
-Output
-Creating default
-Asher
-Creating default
-Unknown
-
-
-Key difference:
-- orElse() calls the default method even when a value exists.
-- orElseGet() calls the default method only when the Optional is empty.
- */
 package OptionalClasses.OptionalClassTest1;
+
+/*
+Write a Java program to demonstrate the difference between eager evaluation in Optional.orElse() and lazy evaluation in Optional.orElseGet().
+
+Hint =>
+1. Define a helper method getDefaultName() that logs a message when invoked and returns "Unknown".
+2. Call orElse(getDefaultName()) on a non-empty Optional to observe that the fallback method is still eagerly evaluated.
+3. Call orElseGet(() -> getDefaultName()) on an empty Optional to observe lazy evaluation via a Supplier lambda.
+
+* Author: Asher Mustafa
+* Date: 19-10-2026
+*/
+
 import java.util.*;
 public class OptionalClassTest1 
 {
+    // Helper method that prints a trace message and returns a default name
     static String getDefaultName() {
+        // Log whenever the default value supplier is executed
         System.out.println("Creating default");
+        // Return the fallback name
         return "Unknown";
     }
 
     public static void main(String[] args) {
+        // Create a non-empty Optional holding "Asher"
         Optional<String> name = Optional.of("Asher");
 
+        // Retrieve the value with orElse(); getDefaultName() runs eagerly even though a value is present
         String a = name.orElse(getDefaultName());
+        // Print the resolved value ("Asher")
         System.out.println(a);
         
+        // Create an empty Optional containing no value
         Optional<String> name2= Optional.empty();
+        // Retrieve the value with orElseGet(); supplier executes lazily because name2 is empty
         String b = name2.orElseGet(() -> getDefaultName());
+        // Print the fallback value ("Unknown")
         System.out.println(b);
 }
 }
